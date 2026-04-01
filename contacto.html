@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-highest": "#e5e2e1",
+                        "surface-bright": "#fcf9f8",
+                        "surface": "#fcf9f8",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-secondary-container": "#636262",
+                        "primary": "#af101a",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-surface": "#1c1b1b",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-surface-variant": "#5b403d",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "on-primary-container": "#fff2f0",
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "on-primary-fixed": "#410003",
+                        "primary-container": "#d32f2f",
+                        "outline": "#8f6f6c",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#313030",
+                        "outline-variant": "#e4beba",
+                        "surface-container": "#f0edec",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#ffb3ac",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#ba1a20",
+                        "on-primary-fixed-variant": "#930010",
+                        "tertiary-container": "#707070",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "background": "#fcf9f8",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#e5e2e1",
+                        "primary-fixed-dim": "#ffb3ac",
+                        "surface-container-high": "#ebe7e7",
+                        "surface-container-low": "#f6f3f2",
+                        "on-secondary-fixed-variant": "#474746",
+                        "secondary-container": "#e2dfde",
+                        "primary-fixed": "#ffdad6",
+                        "secondary": "#5f5e5e",
+                        "on-background": "#1c1b1b",
+                        "surface-dim": "#dcd9d9",
+                        "tertiary": "#585757",
+                        "on-tertiary-container": "#f7f4f4"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .text-kern-tight {
+            letter-spacing: -0.02em;
+        }
+
+        .text-tracking-mega {
+            letter-spacing: 0.1em;
+        }
+
+        .bg-charcoal {
+            background-color: #1A1A1B;
+        }
+
+        .bg-slate-deep {
+            background-color: #2D2D2E;
+        }
+
+        .text-charcoal {
+            color: #1A1A1B;
+        }
+
+        .text-slate-deep {
+            color: #2D2D2E;
+        }
+
+        .border-silver {
+            border-color: #e5e7eb;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface">
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-silver">
+        <div class="flex items-center justify-between px-12 h-20 w-full mx-auto">
+            <!-- Logo -->
+            <div class="text-2xl font-black tracking-tighter text-charcoal uppercase">
+                <a href="./index.html">
+                    <img src="./logo.webp" alt="">
+                </a>
+            </div>
+
+            <!-- Links desktop -->
+            <div class="hidden md:flex items-center space-x-10">
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors"
+                    href="./index.html">Inicio</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors"
+                    href="./nosotros.html">Nosotros</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors"
+                    href="./servicios.html">Servicios</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors"
+                    href="./sectores.html">Sectores Atendidos</a>
+            </div>
+
+            <!-- Derecha -->
+            <div class="flex items-center gap-4">
+                <button
+                    class="hidden md:block bg-primary text-on-primary px-8 py-3 font-bold uppercase text-xs tracking-widest hover:bg-black transition-all duration-200">
+                    <a href="./contacto.html">Contáctenos</a>
+                </button>
+                <button id="menu-toggle" class="md:hidden flex flex-col justify-center gap-[5px] p-2">
+                    <span id="line1" class="block w-6 h-[2px] bg-charcoal transition-all duration-300"></span>
+                    <span id="line2" class="block w-6 h-[2px] bg-charcoal transition-all duration-300"></span>
+                    <span id="line3" class="block w-4 h-[2px] bg-primary transition-all duration-300"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú móvil -->
+        <div id="mobile-menu" class="hidden md:hidden flex-col bg-white border-t border-silver">
+            <div class="flex flex-col px-12 py-8 gap-6">
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors border-b border-silver pb-4"
+                    href="./index.html">Inicio</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors border-b border-silver pb-4"
+                    href="./nosotros.html">Nosotros</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors border-b border-silver pb-4"
+                    href="./servicios.html">Servicios</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors border-b border-silver pb-4"
+                    href="./sectores.html">Sectores Atendidos</a>
+                <a href="./contacto.html"
+                    class="bg-primary text-on-primary px-8 py-3 font-bold uppercase text-xs tracking-widest hover:bg-black transition-all duration-200 text-center mt-2">Contáctenos</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Header Rule Line (Architectural Detail) -->
+    <div class="fixed top-20 left-0 w-full h-[1px] bg-on-surface/5 z-40"></div>
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative bg-surface flex items-center min-h-[614px] px-12 md:px-24 overflow-hidden">
+            <!-- Vertical Rule Line Decor -->
+            <div class="absolute left-12 top-0 bottom-0 w-[1px] bg-on-surface/5"></div>
+            <div class="absolute right-12 top-0 bottom-0 w-[1px] bg-on-surface/5"></div>
+            <div class="relative z-10 w-full max-w-5xl">
+
+                <h1
+                    class="text-7xl md:text-9xl font-black text-on-surface tracking-tighter leading-[0.9] uppercase mb-12">
+                    CONTÁCTENOS
+                </h1>
+                <p class="text-xl md:text-2xl text-on-surface-variant max-w-2xl font-body leading-relaxed">
+                    Potenciamos el talento corporativo mediante la precisión.
+                    Conéctate con nuestros consultores estratégicos para definir tu legado profesional.
+                </p>
+            </div>
+            <!-- Subtle Background Texture -->
+            <div class="absolute inset-0 z-0 opacity-10 grayscale pointer-events-none"
+                data-alt="Monochromatic low-angle view of modern glass and steel skyscraper reaching into a clear sky with sharp architectural lines"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsLK1M0927WxoAtUkIS5lURVpp4TpC8vNXQVCvs23U2UZN7IL3M-a2xBe-kRYZQj1vnJFczN0QyKZaHmVUsXTIAW57AXlwkZU8eQpY5fEfARCXBTWqDfJZTsQIULoziyJ48YlyszbRgbLi8irB1c7iKD8wmRwSK91AXaJzdJ8wcB3PccPANVqqTn25SOUEzcm161TknAMNosC2HY6uwtpPV7Yox2aYU1xbJfypQQoHS0Fp0vHH27tSqlsvesOeRozZCH0qia8mKt4'); background-size: cover; background-position: center;">
+            </div>
+        </section>
+        <!-- Main Content Area: Block Mapping Transitions -->
+        <section class="bg-surface-container-low py-32 px-12 md:px-24">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-24">
+                <!-- Contact Form Section (Left 7 cols) -->
+                <div class="lg:col-span-7 bg-surface-container-lowest p-12 shadow-sm relative">
+                    <h2 class="text-3xl font-black uppercase tracking-tight mb-12">Escríbanos</h2>
+                    <form class="space-y-8">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="space-y-2">
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant">Nombre</label>
+                                <input
+                                    class="w-full bg-surface-container-high border-none p-4 focus:ring-2 focus:ring-primary outline-none transition-all"
+                                    placeholder="Nombre completo" type="text" />
+                            </div>
+                            <div class="space-y-2">
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant">Apellido</label>
+                                <input
+                                    class="w-full bg-surface-container-high border-none p-4 focus:ring-2 focus:ring-primary outline-none transition-all"
+                                    placeholder="Apellido" type="text" />
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="space-y-2">
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant">Teléfono</label>
+                                <input
+                                    class="w-full bg-surface-container-high border-none p-4 focus:ring-2 focus:ring-primary outline-none transition-all"
+                                    placeholder="+51 000 000 000" type="tel" />
+                            </div>
+                            <div class="space-y-2">
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant">Correo
+                                    electrónico</label>
+                                <input
+                                    class="w-full bg-surface-container-high border-none p-4 focus:ring-2 focus:ring-primary outline-none transition-all"
+                                    placeholder="ejemplo@ejemplo.com" type="email" />
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label
+                                class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant">Mensaje</label>
+                            <textarea
+                                class="w-full bg-surface-container-high border-none p-4 focus:ring-2 focus:ring-primary outline-none transition-all resize-none"
+                                placeholder="¿Cómo podemos colaborar?" rows="6"></textarea>
+                        </div>
+                        <div class="pt-4">
+                            <button
+                                class="bg-primary-container text-on-primary-container w-full md:w-auto px-12 py-5 font-black uppercase tracking-[0.2em] text-sm hover:bg-on-primary-fixed-variant transition-all duration-300 active:scale-[0.98]">
+                                ENVIAR MENSAJE
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <!-- Info Section (Right 5 cols) -->
+                <div class="lg:col-span-5 space-y-16">
+                    <div>
+                        <h3 class="text-xs font-black uppercase tracking-[0.3em] text-primary mb-8">Ubicación
+                        </h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-primary mt-1"
+                                    data-icon="location_on">location_on</span>
+                                <div class="text-on-surface">
+                                    <p class="font-bold text-lg mb-1">Av. Circunvalación Golf Los Incas Nro. 208, Torre
+                                        3,</p>
+                                    <p class="text-on-surface-variant leading-relaxed">
+                                        Oficina 602B, Santiago de Surco<br />
+
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xs font-black uppercase tracking-[0.3em] text-primary mb-8">Canales Directos
+                        </h3>
+                        <div class="space-y-8">
+                            <div class="flex items-center gap-4">
+                                <span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+                                <span class="text-xl font-bold">+51 987 654 321</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+                                <span class="text-xl font-bold">jruiz@corporacionibgroup.pe</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8 border-l-4 border-primary bg-surface-container">
+                        <p class="text-sm font-body italic text-on-surface-variant leading-relaxed">
+                            "Nuestra infraestructura está diseñada para soportar las ambiciones más audaces de la
+                            industria moderna."
+                        </p>
+                    </div>
+                    <!-- Map Placeholder / Image -->
+                    <div
+                        class="w-full aspect-video grayscale hover:grayscale-0 transition-all duration-700 overflow-hidden shadow-inner">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.4568639698336!2d-76.9665334!3d-12.080844500000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c6ff58810593%3A0xc81511ec9f263878!2sAv.%20Circunvalaci%C3%B3n%20del%20Golf%20los%20Incas%20208%2C%20Santiago%20de%20Surco%2015023!5e0!3m2!1ses-419!2spe!4v1775000844518!5m2!1ses-419!2spe"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA / Texture Section -->
+        <section
+            class="h-[409px] bg-on-surface flex flex-col justify-center items-center text-center px-12 relative overflow-hidden">
+            <div class="absolute inset-0 opacity-20"
+                style="background-image: radial-gradient(#af101a 1px, transparent 1px); background-size: 40px 40px;">
+            </div>
+            <div class="relative z-10">
+                <h2 class="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter mb-6">Presencia
+                    Institucional.</h2>
+                <div class="h-1 w-24 bg-primary mx-auto"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white pt-20 pb-10 border-t border-white/5">
+        <div class="container mx-auto px-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-16">
+                <!-- Brand Column -->
+                <div class="space-y-6">
+                    <div class="text-2xl font-black tracking-tighter uppercase text-white">
+                        <img src="./logo.webp" alt="" style="filter: brightness(0) invert(1);" width="180px">
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed max-w-xs">
+                        Líderes en soluciones de outsourcing estratégico y gestión de talento humano. Transformamos la
+                        eficiencia operativa de las organizaciones mediante procesos autónomos y personal altamente
+                        especializado.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a class="w-10 h-10 bg-slate-deep border border-white/10 flex items-center justify-center hover:bg-primary transition-all duration-300"
+                            href="#">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a class="w-10 h-10 bg-slate-deep border border-white/10 flex items-center justify-center hover:bg-primary transition-all duration-300"
+                            href="#">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a class="w-10 h-10 bg-slate-deep border border-white/10 flex items-center justify-center hover:bg-primary transition-all duration-300"
+                            href="#">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Navigation Links -->
+                <div class="space-y-6">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-white border-l-2 border-primary pl-4">
+                        Enlaces Rapidos</h4>
+                    <ul class="space-y-4">
+                        <li><a class="text-gray-400 hover:text-primary text-sm transition-colors duration-200"
+                                href="./index.html">Inicio</a></li>
+                        <li><a class="text-gray-400 hover:text-primary text-sm transition-colors duration-200"
+                                href="./nosotros.html">Nosotros</a></li>
+                        <li><a class="text-gray-400 hover:text-primary text-sm transition-colors duration-200"
+                                href="./servicios.html">Servicios</a></li>
+                        <li><a class="text-gray-400 hover:text-primary text-sm transition-colors duration-200"
+                                href="./sectores.html">Sectores Atendidos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-6">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-white border-l-2 border-primary pl-4">
+                        Contacto</h4>
+                    <div class="space-y-4 text-sm text-gray-400">
+                        <div class="flex items-start space-x-3">
+                            <span class="material-symbols-outlined text-primary text-lg"
+                                data-icon="location_on">location_on</span>
+                            <span>Av. Circunvalación Golf Los Incas Nro. 208, Torre 3, <br> Oficina 602B, Santiago de
+                                Surco</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="material-symbols-outlined text-primary text-lg" data-icon="call">call</span>
+                            <span>+51 987 654 321</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="material-symbols-outlined text-primary text-lg" data-icon="mail">mail</span>
+                            <span>jruiz@corporacionibgroup.pe</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/5">
+
+                <p class="text-xs text-gray-500 font-medium text-center">
+
+                    Copyright © 2026 Todos los derechos reservados | IBCORP SAC.
+                </p>
+
+
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('menu-toggle');
+        const menu = document.getElementById('mobile-menu');
+        const line1 = document.getElementById('line1');
+        const line2 = document.getElementById('line2');
+        const line3 = document.getElementById('line3');
+
+        let open = false;
+
+        toggle.addEventListener('click', function () {
+            open = !open;
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+
+            // Animación X
+            if (open) {
+                line1.style.transform = 'translateY(7px) rotate(45deg)';
+                line2.style.opacity = '0';
+                line3.style.transform = 'translateY(-7px) rotate(-45deg)';
+                line3.style.width = '24px';
+            } else {
+                line1.style.transform = '';
+                line2.style.opacity = '1';
+                line3.style.transform = '';
+                line3.style.width = '16px';
+            }
+        });
+    </script>
+</body>
+
+</html>

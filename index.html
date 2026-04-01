@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>IB Contrata | Expertos en Contratación y Outsourcing Estratégico</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            color: #1A1A1B;
+        }
+
+        .text-stroke-thin {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+        }
+
+        .bg-charcoal {
+            background-color: #1A1A1B;
+        }
+
+        .bg-slate-deep {
+            background-color: #2D2D2E;
+        }
+
+        .text-charcoal {
+            color: #1A1A1B;
+        }
+
+        .text-slate-deep {
+            color: #2D2D2E;
+        }
+
+        .border-silver {
+            border-color: #e5e7eb;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-container": "#f7f4f4",
+                        "on-secondary-container": "#636262",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#410003",
+                        "tertiary": "#585757",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#ebe7e7",
+                        "surface-container": "#f0edec",
+                        "surface": "#f8f9fa",
+                        "on-surface": "#1A1A1B",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#ffb3ac",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#474746",
+                        "inverse-surface": "#313030",
+                        "on-background": "#1A1A1B",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#af101a",
+                        "surface-dim": "#dcd9d9",
+                        "on-surface-variant": "#5b403d",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface-container-highest": "#e5e2e1",
+                        "background": "#f8f9fa",
+                        "on-primary-container": "#fff2f0",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-variant": "#e5e2e1",
+                        "on-primary-fixed-variant": "#930010",
+                        "surface-tint": "#ba1a20",
+                        "primary": "#af101a",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "outline": "#8f6f6c",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffdad6",
+                        "surface-container-low": "#f6f3f2",
+                        "secondary-container": "#e2dfde",
+                        "outline-variant": "#e4beba",
+                        "primary-fixed-dim": "#ffb3ac",
+                        "tertiary-container": "#707070",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "secondary": "#585757"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "0px" },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="antialiased">
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-silver">
+        <div class="flex items-center justify-between px-12 h-20 w-full mx-auto">
+            <!-- Logo -->
+            <div class="text-2xl font-black tracking-tighter text-charcoal uppercase">
+                <a href="./index.html">
+                    <img src="./logo.webp" alt="">
+                </a>
+            </div>
+
+            <!-- Links desktop -->
+            <div class="hidden md:flex items-center space-x-10">
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-primary border-b-2 border-primary pb-1"
+                    href="#">Inicio</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors"
+                    href="./nosotros.html">Nosotros</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors"
+                    href="./servicios.html">Servicios</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors"
+                    href="./sectores.html">Sectores Atendidos</a>
+            </div>
+
+            <!-- Derecha -->
+            <div class="flex items-center gap-4">
+                <button
+                    class="hidden md:block bg-primary text-on-primary px-8 py-3 font-bold uppercase text-xs tracking-widest hover:bg-black transition-all duration-200">
+                    <a href="./contacto.html">Contáctenos</a>
+                </button>
+                <button id="menu-toggle" class="md:hidden flex flex-col justify-center gap-[5px] p-2">
+                    <span id="line1" class="block w-6 h-[2px] bg-charcoal transition-all duration-300"></span>
+                    <span id="line2" class="block w-6 h-[2px] bg-charcoal transition-all duration-300"></span>
+                    <span id="line3" class="block w-4 h-[2px] bg-primary transition-all duration-300"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú móvil -->
+        <div id="mobile-menu" class="hidden md:hidden flex-col bg-white border-t border-silver">
+            <div class="flex flex-col px-12 py-8 gap-6">
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-primary border-b border-silver pb-4"
+                    href="./index.html">Inicio</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors border-b border-silver pb-4"
+                    href="./nosotros.html">Nosotros</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors border-b border-silver pb-4"
+                    href="./servicios.html">Servicios</a>
+                <a class="font-inter font-bold uppercase tracking-widest text-sm text-slate-deep hover:text-primary transition-colors border-b border-silver pb-4"
+                    href="./sectores.html">Sectores Atendidos</a>
+                <a href="./contacto.html"
+                    class="bg-primary text-on-primary px-8 py-3 font-bold uppercase text-xs tracking-widest hover:bg-black transition-all duration-200 text-center mt-2">Contáctenos</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative h-[921px] flex items-center bg-charcoal overflow-hidden">
+            <div class="absolute inset-0 opacity-40">
+                <img alt="Modern Corporate Office" class="w-full h-full object-cover grayscale"
+                    data-alt="dramatic wide shot of a futuristic glass and steel corporate office interior with sharp architectural lines and cinematic lighting"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrr41FKtgzyhZ5NqrxIVrVvw86mACC3zEQhjwgq7UUVf4NXG_OixHTLDE1Rs-3_QR3xGF6oaggWiQA_dFblOd7uwUwJ1j_eOrQ5K90i0qKhGZat9HWqkjilQY5Z-QkYUPTV89ElGBphusrvs3kHKCV89WbPJL6eEZm34kRPU3izV2zsz0Kfsnj30eWXRuPIdz0uMrZwuHO9Y1rSYuiVtxHQTq4oCTWPHKd_beA2q647icoUve597zRj3qoA9ZuS9omX6VEJlSWmH0" />
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/80 to-transparent"></div>
+            <div class="relative z-10 container mx-auto px-12">
+                <div class="max-w-4xl">
+                    <span
+                        class="inline-block bg-primary text-on-primary px-4 py-1 text-xs font-bold uppercase tracking-[0.2em] mb-6">Líderes
+                        en Outsourcing</span>
+                    <h1 class="text-white text-6xl md:text-8xl font-black leading-none tracking-tighter mb-8 uppercase">
+                        Expertos en <span class="text-primary">Contratación</span> y Outsourcing Estratégico
+                    </h1>
+                    <div class="flex flex-col md:flex-row gap-4">
+                        <button
+                            class="bg-primary text-on-primary px-10 py-5 font-bold uppercase text-sm tracking-widest hover:bg-white hover:text-red-500  hover:text-charcoal transition-all">
+                            <a href="./servicios.html">
+
+                                Ver Servicios
+                            </a>
+                        </button>
+                        <button
+                            class="bg-transparent border-2 border-white text-white px-10 py-5 font-bold uppercase text-sm tracking-widest hover:bg-white hover:text-red-500  hover:text-charcoal transition-all">
+                            <a href="./contacto.html">
+                                Contactar
+                            </a>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-0 left-0 w-full h-1 bg-primary/30"></div>
+        </section>
+
+        <!-- Specialist Outsourcing Section -->
+        <section class="py-40 bg-white">
+            <div class="container mx-auto px-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-24 items-start">
+                    <div class="lg:col-span-5">
+                        <h2 class="text-4xl font-bold uppercase tracking-tight leading-tight mb-10 text-charcoal">
+                            Administración <br /><span class="font-light text-primary">Autónoma y Eficiente</span>
+                        </h2>
+                        <p class="text-xl text-secondary leading-relaxed font-light max-w-lg">
+                            Garantizamos la continuidad operativa y el cumplimiento de los más altos estándares mediante
+                            una gestión totalmente autónoma dentro de sus instalaciones.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-px bg-outline">
+                        <div class="bg-white p-12 group transition-all duration-500">
+                            <span class="material-symbols-outlined text-3xl text-primary mb-8"
+                                data-icon="settings_suggest">settings_suggest</span>
+                            <h3 class="text-xs font-bold uppercase tracking-[0.2em] mb-4 text-charcoal">Gestión de
+                                Procesos</h3>
+                            <p class="text-sm text-secondary font-light leading-relaxed">Optimización integral de flujos
+                                de trabajo críticos bajo supervisión experta.</p>
+                        </div>
+                        <div class="bg-white p-12 group transition-all duration-500">
+                            <span class="material-symbols-outlined text-3xl text-primary mb-8"
+                                data-icon="engineering">engineering</span>
+                            <h3 class="text-xs font-bold uppercase tracking-[0.2em] mb-4 text-charcoal">Personal
+                                Especializado</h3>
+                            <p class="text-sm text-secondary font-light leading-relaxed">Acceso inmediato a talento
+                                técnico altamente cualificado y evaluado.</p>
+                        </div>
+                        <div class="bg-white p-12 group transition-all duration-500">
+                            <span class="material-symbols-outlined text-3xl text-primary mb-8"
+                                data-icon="verified_user">verified_user</span>
+                            <h3 class="text-xs font-bold uppercase tracking-[0.2em] mb-4 text-charcoal">Cumplimiento
+                                Legal</h3>
+                            <p class="text-sm text-secondary font-light leading-relaxed">Mitigación total de riesgos
+                                laborales y normativos en cada contratación.</p>
+                        </div>
+                        <div class="bg-white p-12 group transition-all duration-500">
+                            <span class="material-symbols-outlined text-3xl text-primary mb-8"
+                                data-icon="monitoring">monitoring</span>
+                            <h3 class="text-xs font-bold uppercase tracking-[0.2em] mb-4 text-charcoal">Reporte
+                                Analítico</h3>
+                            <p class="text-sm text-secondary font-light leading-relaxed">Métricas de desempeño y KPI's
+                                claros para su toma de decisiones.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Benefits/Impact Section -->
+        <section class="py-24 bg-charcoal text-white overflow-hidden relative">
+            <div
+                class="absolute top-0 right-0 transform translate-x-1/4 -translate-y-1/4 opacity-[0.03] select-none pointer-events-none">
+                <span class="text-[20rem] font-black uppercase leading-none">IMPACT</span>
+            </div>
+            <div class="container mx-auto px-12 relative z-10">
+                <div class="mb-20">
+                    <h2 class="text-5xl md:text-6xl font-black uppercase tracking-tighter mb-4">Fortalecemos la
+                        <br /><span class="text-primary">competitividad</span> de su empresa
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="border-l-4 border-primary/40 pl-8 py-4 hover:border-primary transition-colors">
+                        <div class="text-5xl font-black mb-4 text-stroke-thin text-transparent">01</div>
+                        <h4 class="text-2xl font-bold uppercase mb-4">Mejora de rentabilidad</h4>
+                        <p class="text-gray-400 leading-relaxed">Reducción de costos operativos fijos transformándolos
+                            en variables mediante un esquema eficiente.</p>
+                    </div>
+                    <div class="border-l-4 border-primary/40 pl-8 py-4 hover:border-primary transition-colors">
+                        <div class="text-5xl font-black mb-4 text-stroke-thin text-transparent">02</div>
+                        <h4 class="text-2xl font-bold uppercase mb-4">Gestión de RRHH experta</h4>
+                        <p class="text-gray-400 leading-relaxed">Delegue la complejidad administrativa del capital
+                            humano en manos de consultores certificados.</p>
+                    </div>
+                    <div class="border-l-4 border-primary/40 pl-8 py-4 hover:border-primary transition-colors">
+                        <div class="text-5xl font-black mb-4 text-stroke-thin text-transparent">03</div>
+                        <h4 class="text-2xl font-bold uppercase mb-4">Eficiencia operacional</h4>
+                        <p class="text-gray-400 leading-relaxed">Focalización absoluta de su equipo en el core-business
+                            mientras nosotros gestionamos el soporte.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Trust/Experience Section -->
+        <section class="py-24 bg-surface-container-low border-y border-silver">
+            <div class="container mx-auto px-12">
+                <div class="flex flex-col md:flex-row gap-16 items-center">
+                    <div class="w-full md:w-1/2">
+                        <div class="relative">
+                            <img alt="High-level corporate building" class="w-full aspect-[4/5] object-cover grayscale"
+                                data-alt="low angle shot of a massive charcoal grey corporate skyscraper with sharp geometric corners and reflective windows under a clear sky"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoc7XxII_0HkHjGcZTWbtUEXVqJmDLlMJ0U2EMgYW4AdwTEnApDsSxEAVoLqyRpXmf2B6UsG28kbw-LZufKaLbR5dtFA-Ocyqunsdc7FydzPGJ24F_sSHN4aMjiqdlhIGUgsE_JZWWQLbuXALRbeQVZieZlkLhHvpVnPjqL-B_5opD3gwx1K9nQCQI_gESFC4yq0mLlEcrHoDHlxLQ9DtYyiAz17s47aCt-V_eCXbXMqlPxoNY4TBCsj-2ahW7i1-ibU9XdolKk1Y" />
+                            <div
+                                class="absolute -bottom-10 -right-10 bg-slate-deep border-4 border-primary p-12 text-white hidden lg:block shadow-2xl">
+                                <div class="text-6xl font-black">+150</div>
+                                <div class="text-sm font-bold uppercase tracking-widest mt-2">Proyectos Ejecutados</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h2 class="text-4xl font-black uppercase tracking-tighter mb-8 text-charcoal">Trayectoria <span
+                                class="text-primary">Institucional</span></h2>
+                        <p class="text-xl font-medium mb-6 text-slate-deep">Servicios corporativos de alto nivel
+                            diseñados para las demandas del mercado global.</p>
+                        <p class="text-secondary leading-relaxed mb-8">
+                            Con más de una década liderando el sector de outsourcing en la región, IB Contrata se ha
+                            consolidado como el aliado estratégico preferido por multinacionales y grandes empresas
+                            nacionales. Nuestra metodología de 'Gestión por Resultados' asegura que cada proyecto no
+                            solo cumpla, sino que supere las expectativas operativas.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <span class="material-symbols-outlined text-primary"
+                                    data-icon="check_circle">check_circle</span>
+                                <span class="font-bold uppercase text-sm tracking-wide text-charcoal">Check 1</span>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="material-symbols-outlined text-primary"
+                                    data-icon="check_circle">check_circle</span>
+                                <span class="font-bold uppercase text-sm tracking-wide text-charcoal">Check 2</span>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="material-symbols-outlined text-primary"
+                                    data-icon="check_circle">check_circle</span>
+                                <span class="font-bold uppercase text-sm tracking-wide text-charcoal">Check 3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Final CTA Section -->
+        <section class="py-32 bg-slate-deep">
+            <div class="container mx-auto px-12 text-center text-white">
+                <h2 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-10 leading-none">
+                    Inicie su próximo proyecto <br /><span class="text-primary">estratégico</span> hoy
+                </h2>
+                <div class="flex flex-col md:flex-row justify-center gap-6">
+                    <button
+                        class="bg-primary text-white px-12 py-6 font-bold uppercase text-base tracking-[0.2em] hover:bg-white hover:text-red-500  hover:text-charcoal transition-all">
+                        Solicitar Consultoría
+                    </button>
+                    <button
+                        class="bg-transparent border-2 border-white text-white px-12 py-6 font-bold uppercase text-base tracking-[0.2em] hover:bg-white hover:text-red-500  hover:text-charcoal transition-all">
+                        Hablar con un Experto
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white pt-20 pb-10 border-t border-white/5">
+        <div class="container mx-auto px-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-16">
+                <!-- Brand Column -->
+                <div class="space-y-6">
+                    <div class="text-2xl font-black tracking-tighter uppercase text-white">
+                        <img src="./logo.webp" alt="" style="filter: brightness(0) invert(1);" width="180px">
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed max-w-xs">
+                        Líderes en soluciones de outsourcing estratégico y gestión de talento humano. Transformamos la
+                        eficiencia operativa de las organizaciones mediante procesos autónomos y personal altamente
+                        especializado.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a class="w-10 h-10 bg-slate-deep border border-white/10 flex items-center justify-center hover:bg-primary transition-all duration-300"
+                            href="#">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a class="w-10 h-10 bg-slate-deep border border-white/10 flex items-center justify-center hover:bg-primary transition-all duration-300"
+                            href="#">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a class="w-10 h-10 bg-slate-deep border border-white/10 flex items-center justify-center hover:bg-primary transition-all duration-300"
+                            href="#">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Navigation Links -->
+                <div class="space-y-6">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-white border-l-2 border-primary pl-4">
+                        Enlaces Rapidos</h4>
+                    <ul class="space-y-4">
+                        <li><a class="text-gray-400 hover:text-primary text-sm transition-colors duration-200"
+                                href="./index.html">Inicio</a></li>
+                        <li><a class="text-gray-400 hover:text-primary text-sm transition-colors duration-200"
+                                href="./nosotros.html">Nosotros</a></li>
+                        <li><a class="text-gray-400 hover:text-primary text-sm transition-colors duration-200"
+                                href="./servicios.html">Servicios</a></li>
+                        <li><a class="text-gray-400 hover:text-primary text-sm transition-colors duration-200"
+                                href="./sectores.html">Sectores Atendidos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-6">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-white border-l-2 border-primary pl-4">
+                        Contacto</h4>
+                    <div class="space-y-4 text-sm text-gray-400">
+                        <div class="flex items-start space-x-3">
+                            <span class="material-symbols-outlined text-primary text-lg"
+                                data-icon="location_on">location_on</span>
+                            <span>Av. Circunvalación Golf Los Incas Nro. 208, Torre 3, <br> Oficina 602B, Santiago de
+                                Surco</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="material-symbols-outlined text-primary text-lg" data-icon="call">call</span>
+                            <span>+51 987 654 321</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="material-symbols-outlined text-primary text-lg" data-icon="mail">mail</span>
+                            <span>jruiz@corporacionibgroup.pe</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/5">
+
+                <p class="text-xs text-gray-500 font-medium text-center">
+
+                    Copyright © 2026 Todos los derechos reservados | IBCORP SAC.
+                </p>
+
+
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById('menu-toggle');
+        const menu = document.getElementById('mobile-menu');
+        const line1 = document.getElementById('line1');
+        const line2 = document.getElementById('line2');
+        const line3 = document.getElementById('line3');
+
+        let open = false;
+
+        toggle.addEventListener('click', function () {
+            open = !open;
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+
+            // Animación X
+            if (open) {
+                line1.style.transform = 'translateY(7px) rotate(45deg)';
+                line2.style.opacity = '0';
+                line3.style.transform = 'translateY(-7px) rotate(-45deg)';
+                line3.style.width = '24px';
+            } else {
+                line1.style.transform = '';
+                line2.style.opacity = '1';
+                line3.style.transform = '';
+                line3.style.width = '16px';
+            }
+        });
+    </script>
+</body>
+
+</html>
